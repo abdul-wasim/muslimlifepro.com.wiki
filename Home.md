@@ -1,1 +1,1 @@
-Welcome to the muslimlifepro.com wiki!
+Welcome to the [muslimlifepro.com](https://muslimlifepro.com/) wiki!
